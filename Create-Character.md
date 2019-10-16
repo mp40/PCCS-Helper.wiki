@@ -30,3 +30,15 @@ _Invalid Values_
 #### Actions Card
 The character's combat actions are displayed here and divided into impulses.<br>
 The base speed, max speed and hand to hand damage bonus is also displayed.<br>
+
+#### Uniform Card
+The selected uniform type and weight is displayed here.<br>
+It starts with the default uniform type of `normal`.<br>
+Clicking the uniform type allows for selecting different uniform types.<br>
+
+#### Body Armour Card
+The selected helmet/vest body armour and weight is displayed here.<br>
+Both start with the default of no body armour.<br>
+Armour can be added/updated by clicking the appropriate armour type.<br>
+When clicked a list of available armour to select from.<br>
+To select click the desired armour, the list will close and the card will update.<br>
