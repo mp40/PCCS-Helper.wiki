@@ -1,1 +1,1 @@
-Welcome to the PCCS-Helper wiki!
+Welcome to the PCCS-Helper wiki
