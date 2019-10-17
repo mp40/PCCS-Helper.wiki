@@ -1,4 +1,5 @@
-### [The Create Character Nav Bar](#anchor)
+[Name Card](#name-card)
+### The Create Character Nav Bar
 Contains a reference to the total weight of equipment.<br>
 The print icon opens print dialog for a basic game reference sheet when clicked
 
