@@ -4,3 +4,8 @@ Welcome to the PCCS-Helper wiki
 [Create Character](/mp40/PCCS-Helper/wiki/Create-Character)<br>
 &nbsp;&nbsp;&nbsp;[Nav Bar](/mp40/PCCS-Helper/wiki/Create-Character#The-Create-Character-Nav-Bar)<br>
 &nbsp;&nbsp;&nbsp;[Initial Stats and Details](/mp40/PCCS-Helper/wiki/Create-Character#Initial-Stats-and-Details)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Attribute Values Card](/mp40/PCCS-Helper/wiki/Create-Character#Attribute-Values-Card)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Skill Levels Card](/mp40/PCCS-Helper/wiki/Create-Character#Skill-Levels-Card)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Actions-Card](/mp40/PCCS-Helper/wiki/Create-Character#Actions-Card)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Uniform Card](/mp40/PCCS-Helper/wiki/Create-Character#Uniform-Card)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Body Armour Card](/mp40/PCCS-Helper/wiki/Create-Character#Body-Armour-Card)<br>
