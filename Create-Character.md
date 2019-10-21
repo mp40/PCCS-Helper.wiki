@@ -42,3 +42,15 @@ Both start with the default of no body armour.<br>
 Armour can be added/updated by clicking the appropriate armour type.<br>
 When clicked a list of available armour to select from.<br>
 To select click the desired armour, the list will close and the card will update.<br>
+
+### Equipment Card
+Contains information on the selected equipment. The total weight for all equipment is displayed in the header.<br>
+Individual equipment is displayed one per row. Details shown are name, weight in pounds per item, quantity and total weight.<br>
+The equipment row also includes an `X` button to remove the equipment from the list as well as arrow buttons to increment quantity up and down.<br>
+There can never be less than quantity one of an item.<br>
+
+#### Add Equipment
+The `Add Equipment` button opens a modal containing a list of equipment to select from. Equipment is listed by name and weight.<br>
+The list can be filtered using the `Filter List` button. Clicking the button opens a list of tags which can be selected. The `Apply Filter` button applies the filter tags and returns the user to the equipment list.<br>
+Equipment which has any of the selected tags will be the only equipment shown in the list.<br>
+At this stage the filters remain in effect during the session until manually changed in the filter modal.<br>
