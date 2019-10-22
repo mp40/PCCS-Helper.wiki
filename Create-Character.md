@@ -54,3 +54,12 @@ The `Add Equipment` button opens a modal containing a list of equipment to selec
 The list can be filtered using the `Filter List` button. Clicking the button opens a list of tags which can be selected. The `Apply Filter` button applies the filter tags and returns the user to the equipment list.<br>
 Equipment which has any of the selected tags will be the only equipment shown in the list.<br>
 At this stage the filters remain in effect during the session until manually changed in the filter modal.<br>
+
+#### Add Custom Equipment
+The `Add Custom` button opens a modal that has input for equipment name and weight. This can be used to add equipment not on the list.<br>
+Enter the name/description and weight and click `submit` to add to the character's equipment list.
+
+_Invalid Values_
+* nothing entered in the `name` or `weight` field.
+* values of zero or less entered in the `weight` field.
+* non-number values entered in the `weight` field.
