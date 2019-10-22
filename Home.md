@@ -10,3 +10,5 @@ Welcome to the PCCS-Helper wiki
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Uniform Card](/mp40/PCCS-Helper/wiki/Create-Character#Uniform-Card)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Body Armour Card](/mp40/PCCS-Helper/wiki/Create-Character#Body-Armour-Card)<br>
 &nbsp;&nbsp;&nbsp;[Equipment Card](/mp40/PCCS-Helper/wiki/Create-Character#Equipment-Card)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Add Equipment](/mp40/PCCS-Helper/wiki/Create-Character#Add-Equipment)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Add Custom Equipment](/mp40/PCCS-Helper/wiki/Create-Character#Add-Custom-Equipment)<br>
