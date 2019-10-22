@@ -2,6 +2,10 @@
 Contains a reference to the total weight of equipment.<br>
 The print icon opens print dialog for a basic game reference sheet when clicked
 
+_Notes On Printing_
+* For best results use Chrome, print in landscape with no margins or footers/headings.
+* In Firefox, also insure `Print Background Images` is ticked. 
+
 ### Initial Stats and Details
 
 #### Name Card
@@ -63,3 +67,22 @@ _Invalid Values_
 * nothing entered in the `name` or `weight` field.
 * values of zero or less entered in the `weight` field.
 * non-number values entered in the `weight` field.
+
+#### Clear All
+The `Clear All` button removes all equipment from the character's equipment list.
+
+### Weapons Card
+Similar layout to the Equipment Card, except firearms also are displayed with available magazines which can also be incremented.<br>
+
+#### Add Firearm
+The `Add Firearm` button opens a modal containing a list of firearms to select from. Firearms are listed by name and weight. Also the stats for a firearm can be view by clicking the `?` button. The list can also be filtered by firearm type and/or calibre.<br>
+
+#### Modify Firearm
+Once selected firearms can be modified by clicking on its name on Firearms Card.<br>
+_**Magazines**_<br>
+New magazines can be specified in the modify firearm modal by clicking the magazine `add` button. Magazine capacity, weight and type (eg: Mag, CS or Belt) must be entered, then click `Submit`.<br>
+Secondary magazines can be set at primary by clicking the adjacent `primary` button. This moves the secondary magazine to the primary position and updates the firearm weight accordingly.<br>
+Magazines can be removed by clicking the adjacent `remove` button. Custom magazines are deleted, while "offical" magazines are hidden on the Firearms Card and have their quantity set to zero.<br>
+_**Modifications**_<br>
+Firearm modifications can be specified by clicking the relevant `add` button. This opens input for notes on the modification and the weight of the modification.<br>
+Negative values for weight are allowed for cases where the modification would reduce the weight of the weapon (eg: removing the stock).<br>
