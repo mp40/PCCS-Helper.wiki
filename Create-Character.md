@@ -86,3 +86,7 @@ Magazines can be removed by clicking the adjacent `remove` button. Custom magazi
 _**Modifications**_<br>
 Firearm modifications can be specified by clicking the relevant `add` button. This opens input for notes on the modification and the weight of the modification.<br>
 Negative values for weight are allowed for cases where the modification would reduce the weight of the weapon (eg: removing the stock).<br>
+
+#### Add Grenade
+Grenades can be selected by clicking the `Add Grenade` button, which opens a modal with grenades listed by name and weight. Grenade data can be viewed by clicking the adjacent `?` button.<br>
+Selecting a grenade automatically closes the modal. Selected grenades are displayed under firearms on the Weapons Card.
